@@ -50,4 +50,3 @@ INSERT INTO Departments (name, location, head_of_dept) VALUES
 -- Step 6: Verifying the data was inserted correctly.
 
 SELECT * FROM Departments;
-...
