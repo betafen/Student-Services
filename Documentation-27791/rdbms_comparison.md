@@ -43,8 +43,7 @@ Justification:
 
 While PostgreSQL offers more advanced features for very large,
 complex systems, it was not selected because the Student Services
-Management System, while detailed, does not currently require
-PostgreSQL's advanced capabilities, such as complex geographic data
-types or extremely high write concurrency. MariaDB provides sufficient
-performance and feature support for the scale of this system while
-remaining simpler to administer.
+Management System does not currently require PostgreSQL's advanced capabilities,
+such as complex geographic data types or extremely high write concurrency.
+MariaDB provides sufficient performance and feature support for the scale of
+this system while remaining simpler to administer.
